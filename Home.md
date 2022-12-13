@@ -5,7 +5,7 @@ Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én
 Ik hbe eerst uitgezocht welke eventListeners er allemaal waren. Het blijkt een hoop. Om een goed overzicht te krijgen heb ik op het internet een lijst opgezocht waarmee ik verder ben gaan werken. Ik heb een combinatie van klikken, scrollen en vegen.  
 
 ## Ontwerpen
-Het was nog een taak om alle knoppen te animeren. Je moet ook bedenken hoe je wil dat de animatie gaat en hoe de animatie reageert op de eventListener. Ik heb Tien schetsen gemaakt voor de animaties. Ik zal de schetsen met de code uitleggen op de uitleg pagina. 
+Het was nog een taak om alle knoppen te animeren. Je moet ook bedenken hoe je wil dat de animatie gaat en hoe de animatie reageert op de eventListener. Ik heb Tien schetsen gemaakt voor de animaties. Ik zal de schetsen met de code uitleggen op de animatie pagina. 
 
 ## Bouwen
 Het bouwen was leuk. Het is handig om te zien wat je met javascript allemaal kan doen. In de plaats van rekenen in de console heb je nu invloed op het gedrag van de web-pagina. 
