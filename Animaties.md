@@ -39,7 +39,7 @@ a:nth-of-type(1) {
 ```
 Wanneer je op het element klikt wordt hij rood en beweegt het elementje. Dit lijk op een knop die een error geeft. Bijvoorbeeld bij een formulier wanneer je niet alles ingevuld hebt. De achtergrond kleur wordt rood, de rotatie veranderd en de schaal van het element veranderd ook in iedere keyframe. 
 
-2. Mouseover. Spin:
+## 2. Mouseover. Spin:
 ```
 a:nth-of-type(2) {
   position: relative;
@@ -63,3 +63,113 @@ a:nth-of-type(2) {
 ```
 
 Dit element spint wanneer je er met de muis overheen gaat. Dit kan je vergelijken met het :hover effect van CSS. Wanneer het element animeert draait hij een volle 360 graden en wordt hij geel.
+
+## 3. dblclick. Bounce:
+```
+a:nth-of-type(3) {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.bounce {
+  animation-name: bounce;
+  animation-duration: .2s;
+  animation-iteration-count: 1;
+  background-color: rgb(70, 233, 122) !important;
+}
+
+@keyframes bounce {
+  0% {
+    transform: scale(1, 1);
+  }
+  25% {
+    transform: scale(.5, 1);
+  }
+  50% {
+    transform: scale(1, .5);
+  }
+  75% {
+    transform: scale(.5, 1);
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}
+```
+
+Deze animatie laat het element stuiteren wanneer je twee keer snel met de muis er op klikt. Dit komt doordat ik de ratio verander bij elke frame waardoor het een stuiter effect krijg. De kleur van het element veranderd ook naar goed zodat je een slijm effect krijgt.
+
+## 4. Wheel. Disco dance:
+```
+a:nth-of-type(4) {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.discoDance {
+  animation-name: discoDance;
+  animation-duration: .5s;
+  animation-iteration-count: 6;
+  background-color: rgb(70, 233, 122) !important;
+}
+
+@keyframes discoDance {
+  0% {
+    background-color: rgb(245, 51, 51);
+    color: rgb(90, 90, 234);
+    transform: rotate(2deg);
+  }
+  25% {
+    background-color: rgb(90, 90, 234);
+    color: rgb(246, 218, 35);
+    transform: rotate(-2deg);
+  }
+  50% {
+    background-color: rgb(76, 244, 76);
+    color: rgb(239, 64, 239);
+    transform: rotate(2deg);
+  }
+  75% {
+    background-color: rgb(246, 218, 35);
+    color: rgb(90, 90, 234);
+    transform: rotate(-2deg);
+  }
+  100% {
+    background-color: rgb(239, 64, 239);
+    color: rgb(76, 244, 76);
+    transform: rotate(2deg);
+  }
+}
+```
+
+Deze is leuk. Sommige zullen zeggen dat hij funky is. Het is een disco effect. Wanneer je met je muiswiel over het element beweegt krijg je een elemenje dat van kleur wisselt en op en neer sprinkt. Dit heb ik grdaan met de vijf keuframes die van kleur en rotatie wisselen. Dit wordt ook nog eens zes keer herhaald.
+
+## 5. Mouseout. Niet weg gaan:
+```
+a:nth-of-type(5) {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.nietWegGaan {
+  animation-name: nietWegGaan;
+  animation-duration: .15s;
+  animation-iteration-count: 4;
+}
+
+@keyframes nietWegGaan {
+  0% {
+    background-color: rgb(255, 255, 255);
+  }
+}
+```
+
+Wanneer de muis weg gaat van het element wordt de animatie pas uitgevoerd. De achtergrond kleur van het element knippert wit om de gebruiker bijvoorbeeld te laten weten dat hij of zij nog niet klaar is met een onderdeel.
+
+6.
