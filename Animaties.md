@@ -310,7 +310,7 @@ a:nth-of-type(8) {
 
 Wanneer een gebruiker met een touch device over het element veegt verplaatst het element naar rechts en wordt deze groter met een rotatie. Dit heb ik gedaan met de scale en een rotate. Hij verplaatst doormiddel van de translateX.
 
-10. Copy. Happy:
+## 10. Copy. Happy:
 ```
 .copy-input {
   position: relative;
