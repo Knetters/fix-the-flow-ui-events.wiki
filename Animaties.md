@@ -274,3 +274,70 @@ a:nth-of-type(7) {
 ```
 
 De animatie begint pas wanneer de gebruikt het element los laat met een touch device. Het effect wat ik probeer te creeren is een soort kattapult blob effect waardoor er een bolletje weg sprint wanneer je los laat. Dit doe ik door te spelen met de scale van het element en de Y as. 
+
+## 9. Touchmove. Shake:
+```
+a:nth-of-type(8) {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.shake {
+  animation-name: shake;
+  animation-duration: .8s;
+  animation-iteration-count: 1;
+  background-color: rgb(225, 208, 52) !important;
+  z-index: 100;
+}
+
+@keyframes shake {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  30% {
+    transform: scale(1.2, 1.2) translateX(10rem) rotate(5deg);
+  }
+  70% {
+    transform: scale(1.2, 1.2) translateX(10rem) rotate(5deg);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+```
+
+Wanneer een gebruiker met een touch device over het element veegt verplaatst het element naar rechts en wordt deze groter met een rotatie. Dit heb ik gedaan met de scale en een rotate. Hij verplaatst doormiddel van de translateX.
+
+10. Copy. Happy:
+```
+.copy-input {
+  position: relative;
+  color: var(--highlight-secondary);
+}
+
+.happy {
+  animation-name: happy;
+  animation-duration: .3s;
+  animation-iteration-count: 1;
+  background-color: #b5eac7 !important;
+}
+
+@keyframes happy {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  30% {
+    transform: scale(1.1, 1.1) rotate(5deg);
+  }
+  70% {
+    transform: scale(.9, .9) rotate(-5deg);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+```
+
+Ik vind deze heel leuk. JavaScript kan zien wanneer er een element gekopieerd wordt. Hier heb ik een animatie met CSS aan vast geplakt. Ik heb een "blije" animatie geprobeerd te maken die tevoorschijn komt wanneer je de tekst uit het input veld kopieerd. Dit heb ik gedaan doormiddel van een rotate en een scale.
