@@ -172,4 +172,105 @@ a:nth-of-type(5) {
 
 Wanneer de muis weg gaat van het element wordt de animatie pas uitgevoerd. De achtergrond kleur van het element knippert wit om de gebruiker bijvoorbeeld te laten weten dat hij of zij nog niet klaar is met een onderdeel.
 
-6.
+## 6. Keydown. Wiggle:
+```
+input {
+  position: relative;
+}
+
+.wiggle {
+  animation-name: wiggle;
+  animation-duration: .2s;
+  animation-iteration-count: 1;
+  transform: scale(1, .1);
+
+}
+
+@keyframes wiggle {
+  0% {
+    transform: rotate(1deg)
+  }
+  50% {
+    transform: rotate(-1deg);
+  }
+  100% {
+    transform: rotate(1deg);
+  }
+}
+```
+
+Dit is iets anders dan de rest tot nu toe. Dit element is een input veld. Wanneer er een toets geresistreerd wordt gaat deze functie van start. Ik het een kleine wiggle als animatie. Dit heb ik met een hele kleine rotate gedaan waardoor het lijkt alsof het input veld de letters opvangt en moet balanceren.
+
+## 7. Touchstart. Jumper:
+```
+a:nth-of-type(6) {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.jumper {
+  animation-name: jumper;
+  animation-duration: .3s;
+  animation-iteration-count: 2;
+  background-color: rgb(209, 146, 222) !important;
+}
+
+@keyframes jumper {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  10% {
+    transform: scale(1.1, 0.9) translateY(0);
+  }
+  30% {
+    transform: scale(1, 1) translateY(.2rem) rotate(5deg);
+  }
+  60% {
+    transform: scale(1, 1) translateY(-1rem) rotate(-5deg);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+```
+
+We zijn nu aangekomt in het touch screen gedeelte van de eventlistners. Wanneer er het element wordt aangeraakt door een touch device zal de functie uitgevoed worden. De animatie is een kleine spring die gemaakt wordt wanneer je er met je vinger op klikt. De rotate zorgt er voor dat het element kantelt en de scale zorgt voor een kleine opbouw voor een sprong die word uitgevoerd met een translateY.
+
+## 8. Touchend. Blob:
+```
+a:nth-of-type(7) {
+  position: relative;
+  background: var(--highlight-secondary);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.blob {
+  animation-name: blob;
+  animation-duration: .5s;
+  animation-iteration-count: 1;
+  background-color: rgb(209, 146, 222) !important;
+}
+
+@keyframes blob {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  10% {
+    transform: scale(1.4, 0.9) translateY(0);
+  }
+  30% {
+    transform: scale(1.6, 1) translateY(.2rem);
+  }
+  60% {
+    transform: scale(.8, 1.2) translateY(-1rem);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+```
+
+De animatie begint pas wanneer de gebruikt het element los laat met een touch device. Het effect wat ik probeer te creeren is een soort kattapult blob effect waardoor er een bolletje weg sprint wanneer je los laat. Dit doe ik door te spelen met de scale van het element en de Y as. 
